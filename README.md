@@ -1,5 +1,5 @@
 wpa_supplicant and hostapd
---------------------------
+-------------------------- 
 
 Copyright (c) 2002-2026, Jouni Malinen <j@w1.fi> and contributors
 All Rights Reserved.
